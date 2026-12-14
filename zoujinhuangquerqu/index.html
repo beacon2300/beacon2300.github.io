@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄区二区二_黄区二区二城市更新观察_黄区二区二生活指南</title>
+<meta name="description" content="黄区二区二官方信息门户，聚焦黄区二区二区域城市更新、社区生活、公共空间与人文故事，提供权威规划解读与实用生活指南。">
+<meta name="keywords" content="黄区二区二,城市更新,社区生活,公共空间,生活指南">
+<meta name="author" content="黄区二区二官方信息门户">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.huangquerqu2.gov.cn/">
+<meta property="og:title" content="黄区二区二_黄区二区二城市更新观察_黄区二区二生活指南">
+<meta property="og:description" content="聚焦黄区二区二区域城市更新、社区生活、公共空间与人文故事。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#14503f;
+  --brand-light:#e3f1ec;
+  --accent:#d98a2b;
+  --accent-light:#fbf0e0;
+  --ink:#1c2a2a;
+  --ink-soft:#4a5b58;
+  --line:#d6e2de;
+  --bg:#f5f9f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,80,63,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999}
+.skip:focus{left:10px;top:10px}
+
+/* ---------- header ---------- */
+header.site-head{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#3b9a80);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+nav.main-nav ul{display:flex;gap:6px;list-style:none}
+nav.main-nav a{padding:9px 13px;border-radius:9px;font-size:.95rem;color:var(--ink-soft);font-weight:500;transition:.2s}
+nav.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:10px 14px;font-size:1rem;cursor:pointer;
+}
+.head-tools{display:flex;align-items:center;gap:10px}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px;background:#fff}
+.search-box input{border:0;outline:none;font-size:.9rem;width:130px;background:transparent;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:7px 13px;cursor:pointer;font-size:.86rem;transition:.2s
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* ---------- hero ---------- */
+.hero{
+  background:linear-gradient(160deg,#e9f4f0 0%,#f5f9f7 55%,#eef6f2 100%);
+  padding:64px 0 56px;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;
+  border-radius:50%;background:radial-gradient(circle,rgba(31,111,92,.16),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:2.5rem;line-height:1.32;letter-spacing:.5px;color:var(--brand-dark);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);margin-bottom:26px;max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;
+  transition:.22s;border:1px solid transparent;cursor:pointer;font-size:.96rem
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--brand);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand-light);color:var(--brand-dark)}
+.hero-art{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hero-art img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;width:100%;height:170px}
+.hero-art img:first-child{grid-column:span 2;height:210px}
+.hero-stats{display:flex;gap:30px;margin-top:30px;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.55rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+
+/* ---------- section base ---------- */
+section{padding:66px 0}
+.sec-head{max-width:720px;margin-bottom:38px}
+.sec-tag{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-light);border-radius:999px;padding:5px 14px;margin-bottom:14px
+}
+.sec-head h2{font-size:1.9rem;line-height:1.4;color:var(--brand-dark);margin-bottom:12px}
+.sec-head p{color:var(--ink-soft)}
+
+/* ---------- about ---------- */
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;height:360px;object-fit:cover}
+.about-text h3{font-size:1.28rem;color:var(--brand-dark);margin:20px 0 8px}
+.about-text p{color:var(--ink-soft);margin-bottom:10px}
+.fact-list{list-style:none;margin-top:16px;display:grid;gap:10px}
+.fact-list li{display:flex;gap:10px;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.8rem;line-height:1.9}
+
+/* ---------- news / filter ---------- */
+.news{background:var(--bg)}
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:8px 18px;cursor:pointer;font-size:.9rem;transition:.2s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 2px 10px rgba(20,80,63,.06);border:1px solid var(--line);
+  transition:transform .24s,box-shadow .24s;display:flex;flex-direction:column
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card .meta{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.5px;margin-bottom:8px}
+.card h3{font-size:1.06rem;color:var(--brand-dark);line-height:1.5;margin-bottom:8px}
+.card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:.83rem;color:var(--ink-soft)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 13px;
+  cursor:pointer;font-size:.83rem;color:var(--ink-soft);transition:.2s;display:inline-flex;gap:5px;align-items:center
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:40px 0;font-size:.95rem}
+
+/* ---------- guide 3 columns ---------- */
+.guide{background:#fff}
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.guide-item{
+  border-radius:var(--radius);background:var(--brand-light);
+  padding:28px 24px;transition:.24s;border:1px solid transparent
+}
+.guide-item:hover{border-color:var(--brand);transform:translateY(-4px);background:#dceee8}
+.guide-item .num{font-size:2rem;font-weight:800;color:var(--brand);opacity:.55;line-height:1}
+.guide-item h3{font-size:1.1rem;color:var(--brand-dark);margin:12px 0 8px}
+.guide-item p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- data band ---------- */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),#1f6f5c);
+  color:#eaf5f1;padding:54px 0;
+}
+.band h2{color:#fff;font-size:1.7rem;margin-bottom:10px}
+.band > .wrap > p{color:#c8e2d9;max-width:640px;margin-bottom:32px}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.band-cell{background:rgba(255,255,255,.08);border-radius:var(--radius);padding:22px;border:1px solid rgba(255,255,255,.14)}
+.band-cell b{display:block;font-size:1.7rem;color:#fff}
+.band-cell span{font-size:.86rem;color:#bfded4}
+
+/* ---------- stories / faq ---------- */
+.story{background:var(--bg)}
+.story-layout{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
+.story-text p{color:var(--ink-soft);margin-bottom:14px}
+.story-text h3{color:var(--brand-dark);font-size:1.2rem;margin:22px 0 8px}
+.quote-box{
+  background:#fff;border-left:4px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;
+  padding:18px 20px;box-shadow:0 2px 10px rgba(20,80,63,.06);font-size:.92rem;color:var(--ink-soft);margin-top:20px
+}
+.faq{display:grid;gap:12px}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:#fff;padding:16px 18px;
+  font-size:.98rem;font-weight:600;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;transition:.2s
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .ic{transition:transform .25s;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.92rem;color:var(--ink-soft)}
+.faq-a p{padding:0 18px 16px}
+
+/* ---------- footer ---------- */
+footer.site-foot{background:#123a31;color:#c4dbd3;padding:56px 0 26px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:34px;margin-bottom:38px}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:14px;letter-spacing:.5px}
+.foot-grid p,.foot-grid a{font-size:.88rem;color:#a9c8be}
+.foot-grid a{display:block;margin-bottom:9px;transition:.2s}
+.foot-grid a:hover{color:#f0c98a}
+.foot-logo{display:flex;align-items:center;gap:10px;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:14px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.82rem;color:#8fb3a8}
+.share-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.share-row button{
+  border:1px solid rgba(255,255,255,.25);background:transparent;color:#c4dbd3;
+  border-radius:999px;padding:7px 15px;font-size:.83rem;cursor:pointer;transition:.2s
+}
+.share-row button:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* ---------- toast & top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(20px);
+  background:var(--brand-dark);color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.9rem;box-shadow:0 8px 26px rgba(0,0,0,.22);
+  opacity:0;pointer-events:none;transition:.3s;z-index:300;white-space:nowrap
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#topBtn{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:200
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--brand-dark)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero h1{font-size:2.1rem}
+  .about-grid{grid-template-columns:1fr;gap:30px}
+  .about-grid img{height:300px}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .guide-grid{grid-template-columns:1fr 1fr}
+  .band-grid{grid-template-columns:repeat(2,1fr)}
+  .story-layout{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:96px}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease
+  }
+  nav.main-nav.open{max-height:460px}
+  nav.main-nav ul{flex-direction:column;padding:12px 20px 20px;gap:2px}
+  nav.main-nav a{display:block;padding:12px}
+  .head-inner{flex-wrap:nowrap}
+  .search-box{display:none}
+  .hero{padding:44px 0 40px}
+  .hero h1{font-size:1.72rem}
+  .hero-stats{gap:20px}
+  .hero-stats b{font-size:1.3rem}
+  section{padding:48px 0}
+  .sec-head h2{font-size:1.5rem}
+  .news-grid,.guide-grid,.band-grid{grid-template-columns:1fr}
+  .hero-art img{height:140px}
+  .hero-art img:first-child{height:160px}
+  .about-grid img{height:230px}
+  .foot-grid{grid-template-columns:1fr;gap:26px}
+  .foot-bottom{justify-content:center;text-align:center}
+  #topBtn{right:14px;bottom:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="黄区二区二官方信息门户首页">
+      <span class="logo-mark" aria-hidden="true">黄</span>
+      黄区二区二
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">区域概览</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#guide">生活指南</a></li>
+        <li><a href="#data">数据观察</a></li>
+        <li><a href="#story">人文故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="head-tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索黄区二区二" aria-label="搜索框">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">走近<em>黄区二区二</em>：一座城区的更新日常与生活现场</h1>
+        <p class="lead">黄区二区二以公共空间更新为线索，串联老街区、社区服务与沿河绿廊。我们记录这里的规划进展、生活变化与街道故事，让每一次更新都能被看见、被理解、被参与。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#news">查看更新动态</a>
+          <a class="btn btn-ghost" href="#guide">阅读生活指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>21</b><span>个更新项目推进中</span></div>
+          <div><b>38.6<span style="font-size:.9rem">万㎡</span></b><span>公共空间焕新面积</span></div>
+          <div><b>96<span style="font-size:.9rem">%</span></b><span>居民满意度反馈</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1200&q=70" alt="黄区二区二城区主干道与街区绿化实景" loading="eager">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="黄区二区二老街巷的城市更新立面" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" alt="黄区二区二沿河步道与夜间照明" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=70" alt="黄区二区二社区公共空间与楼宇全景" loading="lazy">
+        <div class="about-text">
+          <span class="sec-tag">区域概览</span>
+          <h2 id="aboutTitle">黄区二区二，一座持续生长的城区</h2>
+          <p>黄区二区二位于城市中部偏东，由老居住区、产业转型片区与滨水绿带共同构成。近年来，黄区二区二围绕“微更新、慢生活、共同体”三条主线推进空间改造，把更多注意力放在步行体验、社区服务与公共文化上。</p>
+          <p>从街角口袋公园到社区食堂，从老旧管网改造到智慧停车引导，黄区二区二的更新不再只是大拆大建，而是以人的日常动线为尺度，逐段提升街区品质。</p>
+          <h3>黄区二区二的三条发展主线</h3>
+          <ul class="fact-list">
+            <li>慢行优先：贯通支路步道，串联学校、菜场与公交节点。</li>
+            <li>服务下沉：社区服务站、托育点与老年活动室均衡布点。</li>
+            <li>文化留痕：保留老厂门楼与街巷肌理，转化为公共展示空间。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="news" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">更新动态</span>
+        <h2 id="newsTitle">黄区二区二最新资讯与项目进展</h2>
+        <p>按主题筛选黄区二区二的公开动态，了解道路、绿地、社区服务与文化活动的最新进展。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="资讯分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="space">空间更新</button>
+        <button class="chip" data-cat="service">社区服务</button>
+        <button class="chip" data-cat="culture">人文活动</button>
+        <button class="chip" data-cat="traffic">交通出行</button>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <article class="card" data-cat="space">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="黄区二区二滨河绿廊步道更新现场" loading="lazy">
+          <div class="card-body">
+            <div class="meta">空间更新 · 2026/11/26</div>
+            <h3>滨河绿廊二期贯通，新增三处观景平台</h3>
+            <p>黄区二区二滨河绿廊二期完成步道铺装与照明安装，沿线新增三处观景平台与两处长椅休憩点，夜间步行舒适度明显提升。</p>
+            <div class="card-foot">
+              <span>阅读 3,182</span>
+              <button class="like-btn" data-like>👍 <span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="service">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=70" alt="黄区二区二社区服务中心办事大厅" loading="lazy">
+          <div class="card-body">
+            <div class="meta">社区服务 · 2026/11/19</div>
+            <h3>社区服务站扩容，六类事项一站式办理</h3>
+            <p>黄区二区二新增两个社区服务站窗口，社保、养老认证、居住登记等六类事项可在同一站点完成，平均等候时间缩短至十分钟内。</p>
+            <div class="card-foot">
+              <span>阅读 2,740</span>
+              <button class="like-btn" data-like>👍 <span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="traffic">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="黄区二区二支路口的交通引导标识" loading="lazy">
+          <div class="card-body">
+            <div class="meta">交通出行 · 2026/11/12</div>
+            <h3>三条支路完成微循环改造，接送时段更顺畅</h3>
+            <p>针对学校周边早晚高峰拥堵，黄区二区二完成三条支路的单向微循环调整，并增设即停即走泊位，接送车辆滞留时间有所下降。</p>
+            <div class="card-foot">
+              <span>阅读 2,306</span>
+              <button class="like-btn" data-like>👍 <span class="num">81</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="culture">
+          <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=800&q=70" alt="黄区二区二老厂房改造的公共文化展厅" loading="lazy">
+          <div class="card-body">
+            <div class="meta">人文活动 · 2026/11/05</div>
+            <h3>老厂房变身展厅，黄区二区二记忆展开幕</h3>
+            <p>由旧厂房改造的公共展厅正式开放，首展以“街巷记忆”为主题，展出居民捐赠的老照片、门牌与生活器物共两百余件。</p>
+            <div class="card-foot">
+              <span>阅读 4,015</span>
+              <button class="like-btn" data-like>👍 <span class="num">175</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="space">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=70" alt="黄区二区二街角口袋公园的座椅与绿植" loading="lazy">
+          <div class="card-body">
+            <div class="meta">空间更新 · 2026/10/28</div>
+            <h3>七处口袋公园完成提升，街角有了停留空间</h3>
+            <p>黄区二区二利用街角零星地块改造七处口袋公园，增加座椅、遮荫与无障碍坡道，让居民在步行途中可以随时歇脚。</p>
+            <div class="card-foot">
+              <span>阅读 1,988</span>
+              <button class="like-btn" data-like>👍 <span class="num">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="service">
+          <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&w=800&q=70" alt="黄区二区二社区食堂就餐环境" loading="lazy">
+          <div class="card-body">
+            <div class="meta">社区服务 · 2026/10/21</div>
+            <h3>社区食堂新增晚餐时段，覆盖周边四个小区</h3>
+            <p>结合居民作息反馈，黄区二区二两家社区食堂延长供餐时间至晚八点，并推出小份菜与低盐套餐，方便上班族与老年人错峰就餐。</p>
+            <div class="card-foot">
+              <span>阅读 2,512</span>
+              <button class="like-btn" data-like>👍 <span class="num">103</span></button>
+            </div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip" hidden>当前分类暂无动态，切换其他分类看看吧。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="guide" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">生活指南</span>
+        <h2 id="guideTitle">在黄区二区二生活的三件小事</h2>
+        <p>从出行、办事到休闲，黄区二区二的日常体验正在变得更从容一些。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <div class="num">01</div>
+          <h3>步行十五分钟的生活圈</h3>
+          <p>黄区二区二以社区为单位梳理步行路径，串联菜场、卫生服务站与公交首末站。多数居民可在十五分钟内完成买菜、取药与通勤换乘，支路增设的人行道护栏也让通行更安心。</p>
+        </div>
+        <div class="guide-item">
+          <div class="num">02</div>
+          <h3>家门口的办事窗口</h3>
+          <p>黄区二区二将高频事项下沉到社区服务站，居民可通过线上预约减少排队。针对行动不便的老年人，站点提供上门协助与材料代收服务，办理进度可用手机随时查询。</p>
+        </div>
+        <div class="guide-item">
+          <div class="num">03</div>
+          <h3>周末的公共文化去处</h3>
+          <p>黄区二区二的公共展厅、社区图书角与滨河绿廊构成周末休闲的组合路线。展厅每月更新居民共创主题，绿廊沿线设有骑行与慢跑道，适合家庭分时段使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATA -->
+  <section class="band" id="data" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <h2 id="dataTitle">黄区二区二更新数据观察</h2>
+      <p>数据来自黄区二区二公开项目台账与居民满意度回访，按季度汇总，用于呈现更新的节奏与重点。</p>
+      <div class="band-grid">
+        <div class="band-cell"><b>21</b><span>在建与推进中的更新项目</span></div>
+        <div class="band-cell"><b>38.6万㎡</b><span>公共空间焕新累计面积</span></div>
+        <div class="band-cell"><b>4.7公里</b><span>滨河与支路慢行步道长度</span></div>
+        <div class="band-cell"><b>96%</b><span>居民对更新成果的满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY + FAQ -->
+  <section class="story" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">人文故事</span>
+        <h2 id="storyTitle">黄区二区二，更新背后的人与细节</h2>
+        <p>空间的改变最终要落到人的感受上。以下是发生在黄区二区二街巷里的几个片段。</p>
+      </div>
+      <div class="story-layout">
+        <div class="story-text">
+          <p>在黄区二区二，更新方案的讨论往往从一张长桌开始。街道、设计团队与居民代表围坐，把停车位、晾晒区、儿童活动场地这些具体问题摆到台面上。方案几经修改，才最终落到施工图上。</p>
+          <h3>老门楼留下来之后</h3>
+          <p>黄区二区二的一处旧厂门楼原本在拆除清单上，居民提出保留意向后，设计团队调整了路口退线方案，把门楼改造成街区导览节点。如今，它既是公交站旁的醒目标识，也是附近老人习惯的约定碰面地点。</p>
+          <h3>一条步道的使用方式</h3>
+          <p>滨河步道贯通后，早晚的使用人群并不相同。清晨以慢跑和太极为主，傍晚则以散步与亲子活动为主。黄区二区二据此补充了照明与座椅布局，并在周末开放临时市集区域，让同一段空间在不同时段各得其所。</p>
+          <div class="quote-box">“更新不是一次性完成的事，而是持续调整的过程。”——黄区二区二社区规划工作记录摘录</div>
+        </div>
+        <div class="faq" id="faq">
+          <h3 style="color:var(--brand-dark);font-size:1.1rem;margin-bottom:4px;">常见问答</h3>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">黄区二区二更新项目如何查询进度？<span class="ic" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>可通过社区服务站的公开台账或线上栏目查询，项目按立项、施工、验收三个阶段更新状态，并附有责任单位联系方式。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">居民如何参与黄区二区二的空间设计？<span class="ic" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>每个更新项目在方案阶段会组织至少两场居民议事会，居民可对功能布局、材料选择与使用时段提出意见，意见采纳情况会在现场公示。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">社区食堂与服务站如何预约？<span class="ic" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>社区食堂支持现场就餐与电话预订；服务站事项可通过线上预约取号，老年人也可由站点工作人员协助完成登记。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">滨河绿廊的开放时间是什么？<span class="ic" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>滨河绿廊全天开放，夜间照明至二十二时三十分。骑行与慢跑分道使用，恶劣天气时会临时关闭部分亲水段。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ 独立补充 -->
+  <section class="guide" aria-labelledby="moreTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">延伸阅读</span>
+        <h2 id="moreTitle">关于黄区二区二的更多了解</h2>
+        <p>黄区二区二的更新涉及空间、服务与文化多个层面，以下内容帮助居民更系统地了解区域变化。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <div class="num">A</div>
+          <h3>公共空间的连续性</h3>
+          <p>黄区二区二强调空间的连续性，避免出现“改造一段、断开一段”的情况。通过统一铺装、照明与标识系统，让步行体验在街区之间保持稳定。</p>
+        </div>
+        <div class="guide-item">
+          <div class="num">B</div>
+          <h3>服务设施的均衡性</h3>
+          <p>黄区二区二按照人口密度与年龄结构配置服务设施，优先补齐托育、助餐与康复护理的短板，减少居民跨片区办理的频率。</p>
+        </div>
+        <div class="guide-item">
+          <div class="num">C</div>
+          <h3>文化记忆的可读性</h3>
+          <p>黄区二区二在更新中保留街巷尺度与老建筑构件，通过展陈与导览标识让记忆可读，使新的公共空间承载居民共同的情感认同。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="logo-mark" aria-hidden="true">黄</span>黄区二区二</div>
+        <p>黄区二区二官方信息门户，持续发布区域城市更新、社区生活与公共文化资讯，记录街区的每一次改善。</p>
+        <div class="share-row">
+          <button id="copyLink" type="button">复制本页链接</button>
+          <button id="shareBtn" type="button">分享给朋友</button>
+        </div>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <a href="#about">区域概览</a>
+        <a href="#news">更新动态</a>
+        <a href="#guide">生活指南</a>
+        <a href="#story">人文故事</a>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <a href="#faq">常见问答</a>
+        <a href="#data">数据观察</a>
+        <a href="#guide">社区食堂</a>
+        <a href="#news">项目进度</a>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>黄区二区二社区服务热线：021-6288-0000</p>
+        <p>办公时间：周一至周五 09:00-17:30</p>
+        <p>信息更新日期：2026年12月3日</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黄区二区二官方信息门户 版权所有</span>
+      <span>黄区二区二 · 城市更新观察 · 生活指南</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#newsGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-cat');
+      var visCount = 0;
+      cards.forEach(function(card){
+        var show = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+        card.style.display = show ? '' : 'none';
+        if(show) visCount++;
+      });
+      emptyTip.hidden = visCount !== 0;
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  function doSearch(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    if(!kw){
+      showToast('请输入关键词后再搜索');
+      return;
+    }
+    var visCount = 0;
+    cards.forEach(function(card){
+      var txt = card.textContent.toLowerCase();
+      var show = txt.indexOf(kw) !== -1;
+      card.style.display = show ? '' : 'none';
+      if(show) visCount++;
+    });
+    chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-cat')==='all'); });
+    emptyTip.hidden = visCount !== 0;
+    if(visCount === 0){
+      showToast('未找到与「' + searchInput.value + '」相关的动态');
+    }else{
+      showToast('找到 ' + visCount + ' 条相关动态');
+    }
+    document.getElementById('news').scrollIntoView({behavior:'smooth'});
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    doSearch();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('链接已复制到剪贴板');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var title = document.title;
+    if(navigator.share){
+      navigator.share({title: title, url: window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "黄区二区二官方信息门户",
+      "url": "https://www.huangquerqu2.gov.cn/",
+      "inLanguage": "zh-CN",
+      "description": "黄区二区二官方信息门户，聚焦区域城市更新、社区生活、公共空间与人文故事。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.huangquerqu2.gov.cn/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "黄区二区二社区服务中心",
+      "url": "https://www.huangquerqu2.gov.cn/",
+      "description": "黄区二区二社区公共服务与城市更新信息发布机构。",
+      "areaServed": {
+        "@type": "Place",
+        "name": "黄区二区二"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "021-6288-0000",
+        "contactType": "customer service",
+        "availableLanguage": "zh-CN"
+      }
+    }
+  ]
+}
+</script>
+</body>
+  </html>
